@@ -261,7 +261,7 @@
   "authApiUrl": "https://imperium-auth.imperium-auth-ru.workers.dev",
   "launcherUpdate": {
     "version": "1.0.4",
-    "url": "https://github.com/sopokxd-netizen/imperium-updates/releases/download/New-Versions/Imperium.Launcher_1.0.3_x64-setup.exe",
+    "url": "https://github.com/sopokxd-netizen/imperium-updates/releases/download/New-Versions/Imperium.Launcher_1.0.4_x64-setup.exe",
     "sha256": "C6B68DAA515BCAD79693AF94C0CFEC2D92628E45443AC6EFAE4C40E2660888E1"
   }
 }
