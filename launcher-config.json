@@ -260,8 +260,8 @@
   "adminUsernames": [],
   "authApiUrl": "https://imperium-auth.imperium-auth-ru.workers.dev",
   "launcherUpdate": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "url": "https://github.com/sopokxd-netizen/imperium-updates/releases/tag/New-Versions",
-    "sha256": "AF60DBE24539FF11B9F82B2284FD17109F617726E293A2AA2EF019FC9EBD80CA"
+    "sha256": "B55F1987D827CBECCCDC13EFDF83913BDA5793DD213DA858B7773BDE3C9B51EB"
   }
 }
